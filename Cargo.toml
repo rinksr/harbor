@@ -1,0 +1,13 @@
+[package]
+name = "harbor"
+version = "0.1.0"
+edition = "2021"
+description = "A launcher for the Xbox Series compatibility layer's engine: machine check, preload, play, and what the logs say."
+license = "GPL-3.0-or-later"
+
+[[bin]]
+name = "harbor"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
